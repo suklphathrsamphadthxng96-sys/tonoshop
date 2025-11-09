@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="th">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>สมัครสมาชิก — BLUE SHOP</title>
+<link rel="stylesheet" href="style.css" />
+</head><body>
+<main class="auth">
+  <div class="card">
+    <h2>สมัครสมาชิก</h2>
+    <p class="info">ชื่อผู้ใช้ต้องเป็นภาษาอังกฤษเท่านั้น (no spaces)</p>
+    <label>Username (English only)</label><input id="regUser" placeholder="USERNAME">
+    <label>รหัสผ่าน</label><input id="regPass" type="password">
+    <label>ยืนยันรหัสผ่าน</label><input id="regPass2" type="password">
+    <label>เบอร์โทรศัพท์ (ไม่บังคับ)</label><input id="regPhone" type="tel">
+    <div style="display:flex;gap:8px;margin-top:10px">
+      <button id="btnRegister" class="btn primary">สมัครสมาชิก</button>
+      <a class="btn outline" href="login.html">ไปหน้าล็อกอิน</a>
+    </div>
+    <p id="regMsg" class="msg"></p>
+  </div>
+</main>
+<script type="module" src="./supabase.js"></script>
+<script type="module" src="./script.js"></script>
+</body></html>

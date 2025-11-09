@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="th">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>เข้าสู่ระบบ — BLUE SHOP</title>
+<link rel="stylesheet" href="style.css" />
+</head><body>
+<main class="auth">
+  <div class="card">
+    <h2>เข้าสู่ระบบ</h2>
+    <label>ชื่อผู้ใช้ (English only)</label><input id="username" placeholder="username">
+    <label>รหัสผ่าน</label><input id="password" type="password" placeholder="password">
+    <div style="display:flex;gap:8px;margin-top:10px">
+      <button id="btnLogin" class="btn primary">เข้าสู่ระบบ</button>
+      <a class="btn outline" href="register.html">สมัครสมาชิก</a>
+    </div>
+    <p id="msg" class="msg"></p>
+  </div>
+</main>
+<script type="module" src="./supabase.js"></script>
+<script type="module" src="./script.js"></script>
+</body></html>

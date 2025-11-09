@@ -1,0 +1,32 @@
+:root{
+  --bg:#eef7fb;
+  --accent1:#7fb4ff;
+  --accent2:#b6afff;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --text:#0f172a;
+}
+*{box-sizing:border-box;font-family:Inter,system-ui,Arial,Helvetica,sans-serif}
+body{margin:0;background:linear-gradient(180deg,var(--bg),#f7fbfe);color:var(--text)}
+.topbar{display:flex;align-items:center;gap:12px;padding:12px 16px;background:transparent;position:sticky;top:0;z-index:10}
+.logo{width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+.title{font-weight:700;font-size:18px}
+.userbox{margin-left:auto;font-weight:600}
+.hamburger{font-size:20px;cursor:pointer;padding:6px}
+.hamburger{position:fixed;left:12px;top:12px;z-index:20;background:#fff;padding:8px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.08);cursor:pointer}
+.sidemenu{position:fixed;left:0;top:0;height:100%;width:320px;background:var(--card);box-shadow:2px 6px 30px rgba(2,6,23,0.08);padding:18px;transform:translateX(-110%);transition:transform .25s}
+.sidemenu.show{transform:translateX(0)}
+.container{max-width:980px;margin:18px auto;padding:8px}
+.hero{background:linear-gradient(135deg,var(--accent1),var(--accent2));color:white;padding:36px;border-radius:12px;text-align:center}
+.btn{padding:12px 20px;border-radius:10px;cursor:pointer;border:none}
+.btn.primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff}
+.btn.outline{background:white;color:var(--text);box-shadow:0 6px 20px rgba(11,50,90,0.06)}
+.card{background:var(--card);padding:12px;border-radius:12px;box-shadow:0 8px 24px rgba(11,50,90,0.04)}
+input{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef6;margin-top:6px}
+.msg{color:#b91c1c;margin-top:12px;font-weight:700}
+.notice{margin-top:12px;color:var(--muted);font-weight:600}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:12px}
+.product-card{background:linear-gradient(180deg,#fff,#fbfdff);padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(11,50,90,0.05)}
+.footer{padding:16px;text-align:center;color:var(--muted);margin-top:18px}
+.auth{min-height:80vh;display:flex;align-items:center;justify-content:center;padding:20px}
+@media(max-width:640px){.hero h1{font-size:36px}.sidemenu{width:86%}}

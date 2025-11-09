@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Admin — BLUE SHOP</title>
+<link rel="stylesheet" href="style.css" />
+</head><body>
+<header class="topbar"><div class="logo">BL</div><div class="title">Admin Dashboard</div><div id="userBox"></div></header>
+<main class="container">
+  <section class="card">
+    <h2>เพิ่ม/แก้ไขสินค้า (Admin เท่านั้น)</h2>
+    <label>ชื่อสินค้า</label><input id="p_name">
+    <label>ราคา</label><input id="p_price" type="number">
+    <label>คำอธิบาย</label><input id="p_desc" placeholder="คำอธิบายสั้นๆ">
+    <label>ลิงก์รูปภาพ (URL)</label><input id="p_image" placeholder="https://...">
+    <label>ลิงก์หน้าสินค้า/หน้าซื้อ (URL)</label><input id="p_link" placeholder="https://...">
+    <div style="display:flex;gap:8px;margin-top:10px">
+      <button id="addProduct" class="btn primary">เพิ่ม/อัปเดต</button>
+      <button id="refreshProducts" class="btn outline">รีเฟรช</button>
+    </div>
+    <p id="adminMsg" class="msg"></p>
+  </section>
+
+  <section class="card" style="margin-top:12px">
+    <h3>รายการสินค้า</h3>
+    <div id="adminProducts"></div>
+  </section>
+
+  <section class="card" style="margin-top:12px">
+    <h3>จำนวนสมาชิก</h3>
+    <div id="adminMemberCount">--</div>
+  </section>
+</main>
+<script type="module" src="./supabase.js"></script>
+<script type="module" src="./script.js"></script>
+</body></html>

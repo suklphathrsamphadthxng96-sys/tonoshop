@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BLUE SHOP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <button id="menuBtn" class="hamburger" aria-label="เมนู">☰</button>
+  <header class="topbar">
+    <div class="logo">BL</div>
+    <div class="title">BLUE SHOP</div>
+    <div id="userBox" class="userbox"></div>
+  </header>
+
+  <nav id="sideMenu" class="sidemenu" aria-hidden="true">
+    <button id="closeMenu" class="close" aria-label="ปิดเมนู">✕</button>
+    <ul>
+      <li><a href="login.html">เข้าสู่ระบบ / สมัครสมาชิก</a></li>
+      <li><a href="#products" id="productsLink">สินค้าต่างๆ</a></li>
+      <li><a href="#" id="redeemCode">กรอกโค้ดที่แอดมินแจก</a></li>
+      <li><a href="#" id="topupLink">เติมเงิน (TrueMoney)</a></li>
+      <li class="admin-only"><a href="admin.html" id="manageProducts">จัดการสินค้า (Admin)</a></li>
+      <li><a id="facebookLink" href="https://www.facebook.com/share/1FsoERKzFd/" target="_blank">ติดต่อ (Facebook)</a></li>
+    </ul>
+    <div id="memberCount" class="notice">สมาชิก: --</div>
+  </nav>
+
+  <main class="container">
+    <section class="hero card">
+      <h1>BLUE SHOP</h1>
+      <p class="subtitle">ธีมฟ้า-ม่วง อ่อน สบายตา</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="login.html">เข้าสู่ระบบ</a>
+        <a class="btn outline" href="#products">ดูสินค้าและบริการ</a>
+      </div>
+    </section>
+
+    <section id="products" class="products card">
+      <h2>รายการสินค้า</h2>
+      <div class="product-grid" id="productGrid">กำลังโหลด...</div>
+    </section>
+  </main>
+
+  <footer class="footer">© BLUE SHOP</footer>
+
+  <script type="module" src="./supabase.js"></script>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
